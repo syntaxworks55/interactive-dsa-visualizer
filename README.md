@@ -1,6 +1,6 @@
 DSA Visualizer
 
-An all-in-one, interactive web application for visualizing Data Structures and Algorithms step-by-step to enhance learning, problem-solving, and interview preparation.
+An all-in-one, interactive web application for visualizing Data Structures and Algorithms step-by-step to enhance learning, problem-solving, and interview preparation....
 
 
 📌 Table of Contents
