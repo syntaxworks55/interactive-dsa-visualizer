@@ -26,7 +26,7 @@ Whether you're learning DSA for the first time or revising concepts for technica
 - **Responsive interface:** Access visualizations across different screen sizes.
 - **Concept-focused learning:** Understand the logic behind operations instead of memorizing code.
 
-## Data Structures
+## Data Structure
 
 The application covers the following fundamental data structures:
 
