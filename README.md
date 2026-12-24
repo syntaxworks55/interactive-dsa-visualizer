@@ -2,7 +2,7 @@
 
 An interactive Data Structures and Algorithms visualizer that brings core computer science concepts to life through step-by-step animations. Explore how data structures behave, understand how algorithms execute, and see what happens internally as operations are performed.
 
-## Overview
+## Overview:
 
 Learning data structures and algorithms often involves imagining how operations work behind the scenes. DSA Visualizer makes that process easier by turning abstract concepts into interactive visualizations.
 
